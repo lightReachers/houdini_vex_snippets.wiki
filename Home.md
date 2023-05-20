@@ -5,7 +5,7 @@ Hi, These are my personal vex snippets which I found handy for most of my Houdin
 
 ## Get constant value for i attrib for "n" frames w.r.t Frames 
 
-```javascript
+```C
 int n = chi("number_frames");
 f@i = rint(@Frame/n)*n;
 ```
