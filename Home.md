@@ -5,10 +5,10 @@ Hi, These are my personal vex snippets which I found handy for most of my Houdin
 
 ## Get constant value for i attrib for "n" frames w.r.t Frames 
 
-    ```c
-    int n = chi("number_frames");
-    f@i = rint(@Frame/n)*n;
-    ```
+```c
+int n = chi("number_frames");
+f@i = rint(@Frame/n)*n;
+```
 ## Get step segments selection int attrib from noise 
 
     i@segment = int(floor(@noise*chi("steps")));    // @noise is a noise value, can use attrib noise sop or attrib vop for these 
