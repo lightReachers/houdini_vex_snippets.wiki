@@ -27,3 +27,10 @@ if (normalize_height > chf("SLider")) {
     i@active = 1; 
     }
 ```
+
+## Get n unique point groups from n values of a int attrubutes on points
+```C
+i@cluster_id = nearpoint(1, @P);    //  cluster_id attr on points
+setpointgroup(0, sprintf('cluster_%03i', i@cluster_id), @ptnum, 1); 
+```
+
